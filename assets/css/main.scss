@@ -55,9 +55,18 @@ a:hover {
 
 // Header
 header {
+  column-gap: 0.75rem;
   border-bottom: 1.5px solid $border !important;
   padding-bottom: 1.25rem !important;
   margin-bottom: 2.5rem !important;
+}
+
+.site-signature {
+  width: clamp(5.25rem, 26vw, 6.75rem);
+  aspect-ratio: 3;
+  background: #526782;
+  -webkit-mask: url("../img/wang-chenghao.png") center / contain no-repeat;
+  mask: url("../img/wang-chenghao.png") center / contain no-repeat;
 }
 
 .site-name {
@@ -87,8 +96,12 @@ header nav a.active {
 }
 
 // Section headings
+.section-heading,
+.pub-year.pub-manuscripts {
+  font-size: 1.05rem;
+}
+
 .section-heading {
-  font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -234,6 +247,10 @@ header nav a.active {
 .news-text { color: #374151; }
 
 // Publications — year groups
+.pub-selection .pub-list:not(.pub-manuscripts) > .pub-item:not(.pub-selected) {
+  display: none;
+}
+
 .pub-year {
   font-size: 1.15rem;
   font-weight: 700;
@@ -269,6 +286,39 @@ header nav a.active {
 }
 
 .pub-item b { color: $text; }
+
+.pub-link {
+  white-space: nowrap;
+  font-weight: 500;
+  margin-left: 0.2rem;
+}
+
+.pub-with-media {
+  display: grid;
+  grid-template-columns: clamp(9rem, 21%, 12rem) minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.pub-media {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 9rem;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+@media (max-width: 575px) {
+  .pub-with-media {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .pub-media {
+    max-height: 11rem;
+  }
+}
 
 .pub-venue {
   display: inline-block;

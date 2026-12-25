@@ -1,78 +1,175 @@
 <div class="row g-5 mb-5">
-  <div>
-    <h3 class="section-heading">Publications</h3>
+  <div id="publications"{% if include.selected %} class="pub-selection"{% endif %}>
+    <h3 class="section-heading">{% if include.selected %}Selected {% endif %}Publications</h3>
 
-    <div class="pub-year">2026</div>
-    <ul class="pub-list">
+    <div class="pub-year pub-manuscripts">Under Review</div>
+    <ul class="pub-list pub-manuscripts">
       <li class="pub-item">
-        <b>C. Wang</b> and A. Ramezani*, "Dexterous Ball Throwing on a Humanoid Robot via Hierarchical Optimization and RL."
+        <b>C. Wang</b>, T. Jian, M. Grimaldi, G. R. Freeburn, T. Yu, and S. Nabi, "ResJEPACtrl: an Asynchronous Reflexive Controller based on Tactile World Model."
+        <span class="pub-status">(RSS 2027, under review)</span>
+      </li>
+      <li class="pub-item">
+        <b>C. Wang</b> and A. Ramezani, "Dexterous Ball Throwing on a Humanoid Robot via Hierarchical Optimization and RL."
         <span class="pub-status">(in submission)</span>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">Humanoids 2026</span>
-        Y. Wang, <b>C. Wang</b>, X. Li, Z. Teng, X. Hu, R. Zhou, A. Ramezani, J. Du, and Y. Ye*, "Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation," 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids), Santa Clara, CA, USA, December 7–9, 2026.
-      </li>
       <li class="pub-item">
-        <span class="pub-venue">IFAC WC 2026</span>
-        <b>C. Wang</b>, D. Romeres, A. Schperberg, N. Li, and Y. Wang*, "Constrained Sampling MPC for Safe Contact-Rich Control: From Exploration to Precision via Hybrid Refinement," 2026 IFAC World Congress, Busan, Republic of Korea, August 23–28, 2026.
+        <b>C. Wang</b>, E. Sihite, A. Ramezani, A. Ames, and M. Gharib, "Computer-aided Trade-off Allocation for Multi-modal Actuation in Dynamic Locomotion."
+        <span class="pub-status">(npj Robotics, under review)</span>
+      </li>
+    </ul>
+
+    <div class="pub-year" id="publications-2026">2026</div>
+    <ul class="pub-list">
+      <li class="pub-item pub-collab pub-with-media pub-selected">
+        <video class="pub-media" autoplay muted loop playsinline preload="metadata"
+               poster="{{ '/assets/publications/toif.jpg' | relative_url }}"
+               src="{{ '/assets/publications/toif.mp4' | relative_url }}"
+               aria-label="Unitree G1 navigating around obstacles in the lab"></video>
+        <div>
+          <span class="pub-venue">Humanoids 2026</span>
+          Y. Wang, <b>C. Wang</b>, X. Li, Z. Teng, X. Hu, R. Zhou, A. Ramezani, J. Du, and Y. Ye*, "Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation," 2026 IEEE-RAS 25th International Conference on Humanoid Robots (Humanoids), Santa Clara, CA, USA, December 7–9, 2026.
+          <a class="pub-link" href="https://yuhaiw.github.io/TOIF/" aria-label="Webpage for Thinking on Its Feet: Terrain-Aware Hierarchical Control with Proprioceptive Feedback for Humanoid Navigation">[Webpage]</a>
+          <a class="pub-link" href="https://rongxuan-zhou.github.io/Research/TOIF_Humanoids2026.pdf" aria-label="PDF for Thinking on Its Feet">[PDF]</a>
+        </div>
+      </li>
+      <li class="pub-item pub-with-media pub-selected">
+        <a href="{{ '/assets/publications/constrained-sampling-mpc.png' | relative_url }}" aria-label="View the full-size hybrid MPC control diagram">
+          <img class="pub-media" loading="lazy" src="{{ '/assets/publications/constrained-sampling-mpc.png' | relative_url }}" alt="Task residual switching between sampling MPC and SLQ-MPC">
+        </a>
+        <div>
+          <span class="pub-venue">IFAC WC 2026</span>
+          <b>C. Wang</b>, D. Romeres, A. Schperberg, N. Li, and Y. Wang*, "Constrained Sampling MPC for Safe Contact-Rich Control: From Exploration to Precision via Hybrid Refinement," 2026 IFAC World Congress, Busan, Republic of Korea, August 23–28, 2026.
+          <a class="pub-link" href="https://www.merl.com/publications/docs/TR2026-119.pdf" aria-label="PDF for Constrained Sampling MPC for Safe Contact-Rich Control: From Exploration to Precision via Hybrid Refinement">[PDF]</a>
+        </div>
       </li>
     </ul>
 
     <div class="pub-year">2025</div>
     <ul class="pub-list">
-      <li class="pub-item">
-        <span class="pub-venue">IROS 2025</span>
-        <b>C. Wang</b> and A. Ramezani, "Thruster-Enhanced Locomotion: A Decoupled Model Predictive Control with Learned Contact Residuals," 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hangzhou, China, October 19–25, 2025.
+      <li class="pub-item pub-with-media pub-selected">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/crd.webp' | relative_url }}" alt="Husky quadruped walking with thruster assistance">
+        <div>
+          <span class="pub-venue">IROS 2025</span>
+          <b>C. Wang</b> and A. Ramezani, "Thruster-Enhanced Locomotion: A Decoupled Model Predictive Control with Learned Contact Residuals," 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hangzhou, China, October 19–25, 2025.
+          <a class="pub-link" href="https://arxiv.org/abs/2508.03003" aria-label="arXiv for Thruster-Enhanced Locomotion: A Decoupled Model Predictive Control with Learned Contact Residuals">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item">
-        <span class="pub-venue">IROS 2025</span>
-        <b>C. Wang</b>, K. V. Krishnamurthy, S. Pitroda, A. Salagame, I. Mandralis, E. Sihite, A. Ramezani, and M. Gharib, "Dynamic Quadrupedal Legged and Aerial Locomotion via Structure Repurposing," 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hangzhou, China, October 19–25, 2025.
+      <li class="pub-item pub-with-media pub-selected">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/husky.webp' | relative_url }}" alt="Husky transitioning from legged to aerial mode">
+        <div>
+          <span class="pub-venue">IROS 2025</span>
+          <b>C. Wang</b>, K. V. Krishnamurthy, S. Pitroda, A. Salagame, I. Mandralis, E. Sihite, A. Ramezani, and M. Gharib, "Dynamic Quadrupedal Legged and Aerial Locomotion via Structure Repurposing," 2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Hangzhou, China, October 19–25, 2025.
+          <a class="pub-link" href="https://arxiv.org/abs/2510.09526" aria-label="arXiv for Dynamic Quadrupedal Legged and Aerial Locomotion via Structure Repurposing">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">RA-L</span>
-        M. Jia, H. Huang, Z. Zhang, <b>C. Wang</b>, L. Zhao, D. Wang, J. X. Liu, R. Walters, R. Platt, and S. Tellex, "Learning Efficient and Robust Language-conditioned Manipulation using Textual-Visual Relevancy and Equivariant Language Mapping," IEEE Robotics and Automation Letters (RA-L).
+      <li class="pub-item pub-collab pub-with-media pub-selected" id="gem">
+        <video class="pub-media" autoplay muted loop playsinline preload="metadata"
+               poster="{{ '/assets/publications/gem.jpg' | relative_url }}"
+               src="{{ '/assets/publications/gem.mp4' | relative_url }}"
+               aria-label="A robot opens a yellow drawer, places a green container inside, and closes the drawer"></video>
+        <div>
+          <span class="pub-venue">RA-L 2025</span>
+          M. Jia, H. Huang, Z. Zhang, <b>C. Wang</b>, L. Zhao, D. Wang, J. X. Liu, R. Walters, R. Platt, and S. Tellex, "Learning Efficient and Robust Language-conditioned Manipulation using Textual-Visual Relevancy and Equivariant Language Mapping," IEEE Robotics and Automation Letters (RA-L).
+          <a class="pub-link" href="https://mingxi-jia.github.io/gem_page/" aria-label="Webpage for Learning Efficient and Robust Language-conditioned Manipulation using Textual-Visual Relevancy and Equivariant Language Mapping">[Webpage]</a>
+          <a class="pub-link" href="https://arxiv.org/abs/2406.15677" aria-label="arXiv for Learning Efficient and Robust Language-conditioned Manipulation using Textual-Visual Relevancy and Equivariant Language Mapping">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item">
-        <span class="pub-venue">ACC 2025</span>
-        <b>C. Wang</b>, E. Sihite, K. V. Krishnamurthy, S. Pitroda, A. Salagame, A. Ramezani, and M. Gharib, "Quadratic Programming-Based Posture Manipulation and Thrust-vectoring for Agile Dynamic Walking on Narrow Pathways," 2025 American Control Conference (ACC), Denver, CO, June 4–6, 2025.
+      <li class="pub-item pub-with-media pub-selected">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/qp.webp' | relative_url }}" alt="Simulated quadruped walking along a narrow beam with its thrusters labeled">
+        <div>
+          <span class="pub-venue">ACC 2025</span>
+          <b>C. Wang</b>, E. Sihite, K. V. Krishnamurthy, S. Pitroda, A. Salagame, A. Ramezani, and M. Gharib, "Quadratic Programming-Based Posture Manipulation and Thrust-vectoring for Agile Dynamic Walking on Narrow Pathways," 2025 American Control Conference (ACC), Denver, CO, June 4–6, 2025.
+          <a class="pub-link" href="https://arxiv.org/abs/2507.23203" aria-label="arXiv for Quadratic Programming-Based Posture Manipulation and Thrust-vectoring for Agile Dynamic Walking on Narrow Pathways">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">ACC 2025</span>
-        K. V. Krishnamurthy, <b>C. Wang</b>, S. Pitroda, A. Salagame, E. Sihite, A. Ramezani*, and M. Gharib, "Thruster-Assisted Incline Walking of a Legged-Aerial Robot Using Reduced Order Model and Collocation Method," 2025 American Control Conference (ACC), Denver, CO, June 4–6, 2025.
+      <li class="pub-item pub-collab pub-with-media">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/incline-fig3.png' | relative_url }}" alt="Simulated quadruped walking onto a 30-degree slope, with contact forces and thrust vectors">
+        <div>
+          <span class="pub-venue">ACC 2025</span>
+          K. V. Krishnamurthy, <b>C. Wang</b>, S. Pitroda, A. Salagame, E. Sihite, A. Ramezani*, and M. Gharib, "Thruster-Assisted Incline Walking of a Legged-Aerial Robot Using Reduced Order Model and Collocation Method," 2025 American Control Conference (ACC), Denver, CO, June 4–6, 2025.
+          <a class="pub-link" href="https://arxiv.org/abs/2406.13118" aria-label="arXiv for Thruster-Assisted Incline Walking of a Legged-Aerial Robot Using Reduced Order Model and Collocation Method">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">ACC 2025</span>
-        S. Pitroda, E. Sihite, K. V. Krishnamurthy, <b>C. Wang</b>, A. Salagame, A. Ramezani*, and M. Gharib, "Conjugate momentum based thruster force estimate in dynamic multimodal robot," 2025 American Control Conference (ACC), Denver, CO, June 4–6, 2025.
+      <li class="pub-item pub-collab pub-with-media">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/force-fig1.png' | relative_url }}" alt="Harpy biped model with joint positions and applied forces">
+        <div>
+          <span class="pub-venue">ACC 2025</span>
+          S. Pitroda, E. Sihite, K. V. Krishnamurthy, <b>C. Wang</b>, A. Salagame, A. Ramezani*, and M. Gharib, "Conjugate momentum based thruster force estimate in dynamic multimodal robot," 2025 American Control Conference (ACC), Denver, CO, June 4–6, 2025.
+          <a class="pub-link" href="https://arxiv.org/abs/2411.14596" aria-label="arXiv for Conjugate momentum based thruster force estimate in dynamic multimodal robot">[arXiv]</a>
+        </div>
       </li>
     </ul>
 
-    <div class="pub-year">2024</div>
+    <div class="pub-year" id="publications-2024">2024</div>
     <ul class="pub-list">
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">Humanoids 2024</span>
-        E. Sihite, S. Pitroda, T. Liu, <b>C. Wang</b>, K. V. Krishnamurthy, A. Salagame, A. Ramezani, and M. Gharib, "Posture manipulation of thruster-enhanced bipedal robot performing dynamic wall-jumping using model predictive control," 2024 IEEE-RAS International Conference on Humanoid Robots (Humanoids), Nancy, France, November 22–24, 2024.
+      <li class="pub-item pub-collab pub-with-media pub-selected">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/wall-fig1.webp' | relative_url }}" alt="Harpy bipedal robot with two thrusters on its torso">
+        <div>
+          <span class="pub-venue">Humanoids 2024</span>
+          E. Sihite, S. Pitroda, T. Liu, <b>C. Wang</b>, K. V. Krishnamurthy, A. Salagame, A. Ramezani, and M. Gharib, "Posture manipulation of thruster-enhanced bipedal robot performing dynamic wall-jumping using model predictive control," 2024 IEEE-RAS International Conference on Humanoid Robots (Humanoids), Nancy, France, November 22–24, 2024.
+          <a class="pub-link" href="https://par.nsf.gov/servlets/purl/10690938" aria-label="PDF for Posture manipulation of thruster-enhanced bipedal robot performing dynamic wall-jumping using model predictive control">[PDF]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">CoRL 2024</span>
-        B. Hu, X. Zhu*, D. Wang*, Z. Dong*, H. Huang*, <b>C. Wang</b>*, R. Walters, and R. Platt, "OrbitGrasp: SE(3)-Equivariant Grasp Learning," 2024 Conference on Robot Learning (CoRL), Munich, Germany, November 6–9, 2024.
+      <li class="pub-item pub-collab pub-with-media pub-selected">
+        <video class="pub-media" autoplay muted loop playsinline preload="metadata"
+               poster="{{ '/assets/publications/orbitgrasp.jpg' | relative_url }}"
+               src="{{ '/assets/publications/orbitgrasp.mp4' | relative_url }}"
+               aria-label="OrbitGrasp robot arm grasping objects on a tabletop"></video>
+        <div>
+          <span class="pub-venue">CoRL 2024</span>
+          B. Hu, X. Zhu*, D. Wang*, Z. Dong*, H. Huang*, <b>C. Wang</b>*, R. Walters, and R. Platt, "OrbitGrasp: SE(3)-Equivariant Grasp Learning," 2024 Conference on Robot Learning (CoRL), Munich, Germany, November 6–9, 2024.
+          <a class="pub-link" href="https://orbitgrasp.github.io/" aria-label="Webpage for OrbitGrasp: SE(3)-Equivariant Grasp Learning">[Webpage]</a>
+          <a class="pub-link" href="https://arxiv.org/abs/2407.03531" aria-label="arXiv for OrbitGrasp: SE(3)-Equivariant Grasp Learning">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">AIM 2024</span>
-        K. V. Krishnamurthy, <b>C. Wang</b>, S. Pitroda, A. Salagame, E. Sihite, R. Nemovi, A. Ramezani, M. Gharib, "Narrow-Path, Dynamic Walking Using Integrated Posture Manipulation and Thrust Vectoring," IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Boston, MA, July 15–18, 2024.
+      <li class="pub-item pub-collab pub-with-media">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/narrow-fig4.png' | relative_url }}" alt="Body and foot trajectories during narrow-path walking">
+        <div>
+          <span class="pub-venue">AIM 2024</span>
+          K. V. Krishnamurthy, <b>C. Wang</b>, S. Pitroda, A. Salagame, E. Sihite, R. Nemovi, A. Ramezani, M. Gharib, "Narrow-Path, Dynamic Walking Using Integrated Posture Manipulation and Thrust Vectoring," IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Boston, MA, July 15–18, 2024.
+          <a class="pub-link" href="https://arxiv.org/abs/2405.06070" aria-label="arXiv for Narrow-Path, Dynamic Walking Using Integrated Posture Manipulation and Thrust Vectoring">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">AIM 2024</span>
-        S. Pitroda, A. Bondada, K. Venkatesh, A. Salagame, <b>C. Wang</b>, E. Sihite, R. Nemovi, A. Ramezani, and M. Gharib, "Capture Point Control in Thruster Assisted Bipedal Locomotion," IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Boston, MA, July 15–18, 2024.
+      <li class="pub-item pub-collab pub-with-media">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/capture-fig1.png' | relative_url }}" alt="Harpy robot model with thrusters and leg joints labeled">
+        <div>
+          <span class="pub-venue">AIM 2024</span>
+          S. Pitroda, A. Bondada, K. Venkatesh, A. Salagame, <b>C. Wang</b>, E. Sihite, R. Nemovi, A. Ramezani, and M. Gharib, "Capture Point Control in Thruster Assisted Bipedal Locomotion," IEEE/ASME International Conference on Advanced Intelligent Mechatronics (AIM), Boston, MA, July 15–18, 2024.
+          <a class="pub-link" href="https://arxiv.org/abs/2406.14799" aria-label="arXiv for Capture Point Control in Thruster Assisted Bipedal Locomotion">[arXiv]</a>
+        </div>
       </li>
-      <li class="pub-item pub-collab">
-        <span class="pub-venue">ACC 2024</span>
-        A. Salagame, M. Gianello, <b>C. Wang</b>, K. Venkatesh, S. Pitroda, R. Rajput, E. Sihite, M. Leeser, A. Ramezani, "Quadrupedal Locomotion Control On Inclined Surfaces Using Collocation Method," American Control Conference (ACC), Toronto, Canada, July 8–12, 2024.
+      <li class="pub-item pub-collab pub-with-media pub-selected">
+        <img class="pub-media" loading="lazy" src="{{ '/assets/publications/collocation-fig3.png' | relative_url }}" alt="Simscape model of a quadruped on an inclined surface">
+        <div>
+          <span class="pub-venue">ACC 2024</span>
+          A. Salagame, M. Gianello, <b>C. Wang</b>, K. Venkatesh, S. Pitroda, R. Rajput, E. Sihite, M. Leeser, A. Ramezani, "Quadrupedal Locomotion Control On Inclined Surfaces Using Collocation Method," American Control Conference (ACC), Toronto, Canada, July 8–12, 2024.
+          <a class="pub-link" href="https://arxiv.org/abs/2312.08621" aria-label="arXiv for Quadrupedal Locomotion Control On Inclined Surfaces Using Collocation Method">[arXiv]</a>
+        </div>
       </li>
       <li class="pub-item pub-collab">
         <span class="pub-venue">Workshop</span>
         M. Jia, H. Huang, Z. Zhang, <b>C. Wang</b>, L. Zhao, D. Wang, J. X. Liu, R. Walters, R. Platt, and S. Tellex, "Equivariant Open-vocabulary Pick and Place via Language Kernels and Patch-level Semantic Maps," 2024 RSS Workshop on Task Specification for General-Purpose Intelligent Robots, Delft, Netherlands, July 19, 2024.
+        <a class="pub-link" href="https://openreview.net/forum?id=dL7qTbqY6m" aria-label="Webpage for Equivariant Open-vocabulary Pick and Place">[Webpage]</a>
+        <a class="pub-link" href="https://arxiv.org/abs/2406.15677v1" aria-label="arXiv for the 2024 GEM preprint, Open-vocabulary Pick and Place via Patch-level Semantic Maps">[arXiv]</a>
       </li>
     </ul>
 
-</div>
+    {% if include.selected %}
+    <button type="button" class="toggle-btn" id="publications-toggle" aria-expanded="false" aria-controls="publications" hidden>Show more</button>
+    <noscript><a href="{{ '/publications.html' | relative_url }}">All publications</a></noscript>
+    <script>
+      const publicationsToggle = document.getElementById('publications-toggle');
+      publicationsToggle.hidden = false;
+      publicationsToggle.addEventListener('click', function () {
+        const publications = document.getElementById('publications');
+        const expanded = this.getAttribute('aria-expanded') === 'false';
+        publications.classList.toggle('pub-selection', !expanded);
+        this.setAttribute('aria-expanded', String(expanded));
+        this.textContent = expanded ? 'Show less' : 'Show more';
+        this.classList.toggle('expanded', expanded);
+        if (expanded) publications.scrollIntoView({ block: 'start' });
+      });
+    </script>
+    {% endif %}
+  </div>
 </div>
